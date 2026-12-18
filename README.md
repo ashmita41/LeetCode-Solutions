@@ -318,6 +318,7 @@ I frequently update this repository with:
 | [1091-shortest-path-in-binary-matrix](https://github.com/ashmita41/LeetCode-Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1137-height-checker](https://github.com/ashmita41/LeetCode-Solutions/tree/master/1137-height-checker) |
 | [1256-rank-transform-of-an-array](https://github.com/ashmita41/LeetCode-Solutions/tree/master/1256-rank-transform-of-an-array) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/ashmita41/LeetCode-Solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1306-minimum-absolute-difference](https://github.com/ashmita41/LeetCode-Solutions/tree/master/1306-minimum-absolute-difference) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ashmita41/LeetCode-Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1449-print-words-vertically](https://github.com/ashmita41/LeetCode-Solutions/tree/master/1449-print-words-vertically) |
