@@ -368,6 +368,7 @@ I frequently update this repository with:
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/ashmita41/LeetCode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ashmita41/LeetCode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/ashmita41/LeetCode-Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3110-score-of-a-string](https://github.com/ashmita41/LeetCode-Solutions/tree/master/3110-score-of-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
