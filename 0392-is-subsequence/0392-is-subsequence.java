@@ -1,22 +1,15 @@
 class Solution {
     public boolean isSubsequence(String s, String t) {
-        int start = 0;
-        for(int i = 0; i < s.length(); i++) {
-            char a = s.charAt(i);
-            boolean found = false;
+        int sp = 0;
+        int tp = 0;
 
-            for(int j = start; j < t.length(); j++) {
-                char b = t.charAt(j);
-                if(a == b) {
-                    start = j+1;
-                    found = true;
-                    break;
-                } 
+        while (sp < s.length() && tp < t.length()) {
+            if(s.charAt(sp) == t.charAt(tp)){
+                sp++;
             }
-
-            if(!found) return false;
+            tp++;
         }
 
-        return true;
+        return sp == s.length();
     }
 }
